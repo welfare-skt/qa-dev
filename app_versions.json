@@ -32,6 +32,10 @@
 				{
 					"version": "welfare-2.1.1-dev",
 					"link": "https://www.dropbox.com/scl/fi/s55q7pfqpi25xd3twwunt/welfare-2.1.1-dev.apk?rlkey=o1pn4xywtn312q2bd7lr77e8i&st=773w0sai&dl=0"
+			},
+			{
+				"version": "welfare-2.2.0-dev",
+				"link": "https://www.dropbox.com/scl/fi/2j052vdqsm2871zprpv61/welfare-2.2.0-dev.apk?rlkey=xw9uogj71bohqoeh6ud51z0wo&dl=0"
 			}
 		],
 		"qa": [
@@ -124,6 +128,10 @@
 				{
 					"version": "welfare-2.1.1-prd",
 					"link": "https://www.dropbox.com/scl/fi/bzybtw11hc1lyxmpjv7ev/welfare-2.1.1-prd.apk?rlkey=w771dk5an199v5ijv7c41s111&st=1srkerfe&dl=0"
+			},
+			{
+				"version": "welfare-2.2.0-prd",
+				"link": "https://www.dropbox.com/scl/fi/smvga6sx852zrn6drl6tw/welfare-2.2.0-prd.apk?rlkey=7xo14rcub8u2vn7b1mjnbig7d&dl=0"
 			}
 		]
 	},
