@@ -36,6 +36,10 @@
 			{
 				"version": "welfare-2.2.0-dev",
 				"link": "https://www.dropbox.com/scl/fi/2j052vdqsm2871zprpv61/welfare-2.2.0-dev.apk?rlkey=xw9uogj71bohqoeh6ud51z0wo&dl=0"
+			},
+			{
+				"version": "welfare-2.3.0-dev",
+				"link": "https://www.dropbox.com/scl/fi/coi7apbq8z5p7d4ct2v96/welfare-2.3.0-dev.apk?rlkey=r90c5iqko6p9zdydv204hoj3e&dl=0"
 			}
 		],
 		"qa": [
@@ -86,6 +90,10 @@
 			{
 				"version": "welfare-2.2.0-qa",
 				"link": "https://www.dropbox.com/scl/fi/25frqo50yg7nrs4uopa1g/welfare-2.2.0-qa.apk?rlkey=d13wraz4r3cka5r7okncfcbwr&dl=0"
+			},
+			{
+				"version": "welfare-2.3.0-qa",
+				"link": "https://www.dropbox.com/scl/fi/pu9anlpop0k1lsxvpo1yh/welfare-2.3.0-qa.apk?rlkey=m8vwnlzoveir56q3l2b04d7co&dl=0"
 			}
 		],
 		"prod": [
@@ -196,6 +204,11 @@
 				"version": "Welfare_2.9.0_dev",
 				"link": "https://www.dropbox.com/scl/fi/2ewx7jrdhh7eqbbb17bo2/manifest_2.9.0_dev.plist?rlkey=yca747qscb9j7i04meyidd3qz&dl=0",
 				"file": "https://www.dropbox.com/scl/fi/be5t3vg5oyt890m8a7clm/Welfare_2.9.0_dev.ipa?rlkey=uipzkaotqsv4oh4offfox4d0b&dl=0"
+			},
+			{
+				"version": "Welfare_3.2.0_dev",
+				"link": "https://www.dropbox.com/scl/fi/i36a5f83lj8vl0rcprklz/manifest_3.2.0_dev.plist?rlkey=qf1usv090hr5liv0dpljqtsiv&dl=0",
+				"file": "https://www.dropbox.com/scl/fi/57w5xrguyu55713ypd9ck/Welfare_3.2.0_dev.ipa?rlkey=zspe1t2rerdzot0yf2wuhsefq&dl=0"
 			}
 		],
 		"qa": [
@@ -293,6 +306,11 @@
 				"version": "Welfare_3.1.0_qa",
 				"link": "https://www.dropbox.com/scl/fi/63yuxi343ebwh076tgjag/manifest_3.1.0_qa.plist?rlkey=ijoa8q88m3jva917yaxnfsaol&dl=0",
 				"file": "https://www.dropbox.com/scl/fi/689655klqo2ra0budorfg/Welfare_3.1.0_qa.ipa?rlkey=2rpc9dx0oguqj6k0tvc8paxkv&dl=0"
+			},
+			{
+				"version": "Welfare_3.2.0_qa",
+				"link": "https://www.dropbox.com/scl/fi/zxclzyj5a73ursarpwq2h/manifest_3.2.0_qa.plist?rlkey=l2uwtlcb531wog00ndi99vbfk&dl=0",
+				"file": "https://www.dropbox.com/scl/fi/y3qmc7czqb8v3jfb4qi8t/Welfare_3.2.0_qa.ipa?rlkey=iwcd7t9cr5axuzf1d0hodqdpp&dl=0"
 			}
 		],
 		"prod": [
